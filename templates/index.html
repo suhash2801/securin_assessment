@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Recipe Explorer</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+
+<body>
+
+<h1 class="title">Recipe Explorer</h1>
+
+<div class="controls">
+
+
+    <select id="limitSelect" onchange="loadPage(1)">
+        <option value="15">15</option>
+        <option value="25">25</option>
+        <option value="35">35</option>
+        <option value="50">50</option>
+    </select>
+</div>
+<table id="recipeTable">
+
+<thead>
+
+<tr>
+<th>Title</th>
+<th>Cuisine</th>
+<th>Rating</th>
+<th>Total Time</th>
+<th>Serves</th>
+</tr>
+
+</thead>
+
+<tbody id="tableBody"></tbody>
+
+</table>
+
+<div class="pagination">
+
+<button onclick="prevPage()">Prev</button>
+<span id="pageNumber"></span>
+<button onclick="nextPage()">Next</button>
+
+</div>
+
+<div id="drawer" class="drawer">
+
+<div class="drawer-content">
+
+<span class="close" onclick="closeDrawer()">×</span>
+
+<h2 id="drawerTitle"></h2>
+
+<p id="description"></p>
+
+<div class="time-section">
+
+<h3>Total Time <button onclick="toggleTime()">▼</button></h3>
+
+<p id="totalTime"></p>
+
+<div id="extraTime" style="display:none">
+
+<p id="prepTime"></p>
+<p id="cookTime"></p>
+
+</div>
+
+</div>
+
+
+<h3>Nutrition</h3>
+
+<table class="nutrition">
+
+<tbody id="nutritionTable"></tbody>
+
+</table>
+
+</div>
+
+</div>
+<script src="/static/js/app.js"></script>
+
+<script>
+</script>
+</body>
+</html>
